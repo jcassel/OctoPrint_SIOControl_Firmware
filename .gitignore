@@ -1,0 +1,5 @@
+# Local VS Code / Arduino configuration
+.vscode/
+
+# Local build output, if generated in the repository
+build/
