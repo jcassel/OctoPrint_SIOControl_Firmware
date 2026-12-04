@@ -22,7 +22,7 @@ constexpr uint32_t LONG_PRESS_DURATION_MS = 3000,
                    STARTUP_DELAY_MS = 300,
                    INITIAL_REPORT_DELAY_MS = 100,
                    READY_REPORT_INTERVAL_MULTIPLIER = 3;
-constexpr uint32_t SERIAL_BAUD_RATE = 9600;
+constexpr uint32_t SERIAL_BAUD_RATE = 115200;
 // Bounce2 uses this short filter interval before the long-press timer starts.
 constexpr uint8_t INPUT_DEBOUNCE_INTERVAL_MS = 5;
 // This legacy array size is retained for the firmware's additional timer slots.
