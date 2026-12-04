@@ -65,7 +65,7 @@ void fetchIOConfig() {
 
     if (checksum == calculated_checksum) {
         if (debug_enabled) {
-            Serial.println("aply EE IO");
+            Serial.println(F("Apply EEPROM IO settings"));
         }
         for (uint8_t io_index = 0; io_index < IO_SIZE; io_index++) {
             io_type[io_index] = stored_io_types[io_index];
